@@ -1,0 +1,32 @@
+[
+  {
+    "sentence": "This deep learning course is surprisingly clear and useful!",
+    "label": "POSITIVE",
+    "score": 0.9998
+  },
+  {
+    "sentence": "The lecture was boring and the exercises were too hard.",
+    "label": "NEGATIVE",
+    "score": 0.9998
+  },
+  {
+    "sentence": "I love the new PyTorch tutorial, it explains everything step by step.",
+    "label": "POSITIVE",
+    "score": 0.9997
+  },
+  {
+    "sentence": "The movie was not bad, but the ending felt rushed.",
+    "label": "NEGATIVE",
+    "score": 0.9991
+  },
+  {
+    "sentence": "Worst customer service I have ever experienced.",
+    "label": "NEGATIVE",
+    "score": 0.9998
+  },
+  {
+    "sentence": "The food was okay, nothing special.",
+    "label": "NEGATIVE",
+    "score": 0.9834
+  }
+]

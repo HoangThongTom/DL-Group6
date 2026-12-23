@@ -1,0 +1,61 @@
+{
+  "final_config": "1x128, Adam lr=1e-3",
+  "hidden": [
+    128
+  ],
+  "dropout": 0.0,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "epochs": 8,
+  "train_time_s": 111.4,
+  "val_accuracy": 0.883,
+  "test_accuracy": 0.8823,
+  "test_loss": 0.3434,
+  "reloaded_test_accuracy": 0.8823,
+  "experiments": [
+    {
+      "config": "1x128, Adam lr=1e-3",
+      "params": 101770,
+      "epochs": 5,
+      "train_time_s": 16.7,
+      "best_val_acc": 0.8547,
+      "final_val_loss": 0.4245
+    },
+    {
+      "config": "2x256-128, Adam lr=1e-3",
+      "params": 235146,
+      "epochs": 5,
+      "train_time_s": 17.7,
+      "best_val_acc": 0.8523,
+      "final_val_loss": 0.4743
+    },
+    {
+      "config": "2x256-128, SGD lr=1e-2, m=0.9",
+      "params": 235146,
+      "epochs": 5,
+      "train_time_s": 17.9,
+      "best_val_acc": 0.8497,
+      "final_val_loss": 0.4524
+    },
+    {
+      "config": "3x512-256-128, Adam, drop 0.3",
+      "params": 567434,
+      "epochs": 5,
+      "train_time_s": 21.9,
+      "best_val_acc": 0.8487,
+      "final_val_loss": 0.4239
+    }
+  ],
+  "per_class_f1": {
+    "T-shirt/top": 0.8354,
+    "Trouser": 0.9789,
+    "Pullover": 0.7994,
+    "Dress": 0.892,
+    "Coat": 0.8173,
+    "Sandal": 0.949,
+    "Shirt": 0.6652,
+    "Sneaker": 0.9401,
+    "Bag": 0.9735,
+    "Ankle boot": 0.953
+  }
+}

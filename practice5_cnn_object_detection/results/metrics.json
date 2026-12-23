@@ -1,0 +1,237 @@
+{
+  "cnn_from_scratch": {
+    "architecture": "SmallCNN (3 conv blocks)",
+    "epochs": 8,
+    "subset_sizes": {
+      "train": 4000,
+      "val": 1000,
+      "test": 2000
+    },
+    "parameters": 357258,
+    "train_time_s": 55.6,
+    "history": {
+      "train_loss": [
+        2.0456050834655763,
+        1.7774375829696656,
+        1.6837998180389404,
+        1.6209077472686768,
+        1.525921625137329,
+        1.4866488361358643,
+        1.4482228870391847,
+        1.4253525638580322
+      ],
+      "train_acc": [
+        0.2315,
+        0.32925,
+        0.37375,
+        0.38975,
+        0.437,
+        0.45,
+        0.479,
+        0.484
+      ],
+      "val_loss": [
+        1.705737174987793,
+        1.5415468521118163,
+        1.482679533958435,
+        1.495322461128235,
+        1.425951823234558,
+        1.2946130504608155,
+        1.2860298719406127,
+        1.2801287622451782
+      ],
+      "val_acc": [
+        0.371,
+        0.441,
+        0.456,
+        0.464,
+        0.496,
+        0.559,
+        0.558,
+        0.556
+      ]
+    },
+    "test_accuracy": 0.54,
+    "test_loss": 1.324
+  },
+  "architecture_parameters": [
+    {
+      "architecture": "alexnet",
+      "parameters": 61100840,
+      "parameters_M": 61.1
+    },
+    {
+      "architecture": "vgg16",
+      "parameters": 138357544,
+      "parameters_M": 138.4
+    },
+    {
+      "architecture": "resnet50",
+      "parameters": 25557032,
+      "parameters_M": 25.6
+    },
+    {
+      "architecture": "densenet121",
+      "parameters": 7978856,
+      "parameters_M": 8.0
+    },
+    {
+      "architecture": "mobilenet_v3_large",
+      "parameters": 5483032,
+      "parameters_M": 5.5
+    },
+    {
+      "architecture": "efficientnet_b0",
+      "parameters": 5288548,
+      "parameters_M": 5.3
+    },
+    {
+      "architecture": "convnext_tiny",
+      "parameters": 28589128,
+      "parameters_M": 28.6
+    }
+  ],
+  "imagenet_resnet50_top5": {
+    "bus.jpg": [
+      {
+        "class": "minibus",
+        "prob": 0.2439
+      },
+      {
+        "class": "trolleybus",
+        "prob": 0.0594
+      },
+      {
+        "class": "streetcar",
+        "prob": 0.0317
+      },
+      {
+        "class": "police van",
+        "prob": 0.0129
+      },
+      {
+        "class": "passenger car",
+        "prob": 0.0095
+      }
+    ],
+    "zidane.jpg": [
+      {
+        "class": "suit",
+        "prob": 0.4036
+      },
+      {
+        "class": "Windsor tie",
+        "prob": 0.1406
+      },
+      {
+        "class": "vestment",
+        "prob": 0.0153
+      },
+      {
+        "class": "bulletproof vest",
+        "prob": 0.0136
+      },
+      {
+        "class": "groom",
+        "prob": 0.0134
+      }
+    ]
+  },
+  "yolo": {
+    "model": "yolo11n.pt",
+    "conf_threshold": 0.25,
+    "iou_threshold": 0.45,
+    "results": {
+      "bus.jpg": {
+        "inference_time_s": 0.19,
+        "detections": [
+          {
+            "class": "bus",
+            "confidence": 0.94,
+            "box_xyxy": [
+              3.8,
+              229.4,
+              796.2,
+              728.4
+            ]
+          },
+          {
+            "class": "person",
+            "confidence": 0.888,
+            "box_xyxy": [
+              671.0,
+              394.8,
+              809.8,
+              878.7
+            ]
+          },
+          {
+            "class": "person",
+            "confidence": 0.878,
+            "box_xyxy": [
+              47.4,
+              399.6,
+              239.3,
+              904.2
+            ]
+          },
+          {
+            "class": "person",
+            "confidence": 0.856,
+            "box_xyxy": [
+              223.1,
+              408.7,
+              344.5,
+              860.4
+            ]
+          },
+          {
+            "class": "person",
+            "confidence": 0.622,
+            "box_xyxy": [
+              0.0,
+              556.1,
+              68.9,
+              872.4
+            ]
+          }
+        ]
+      },
+      "zidane.jpg": {
+        "inference_time_s": 0.09,
+        "detections": [
+          {
+            "class": "person",
+            "confidence": 0.84,
+            "box_xyxy": [
+              748.5,
+              41.8,
+              1148.1,
+              711.1
+            ]
+          },
+          {
+            "class": "person",
+            "confidence": 0.779,
+            "box_xyxy": [
+              148.6,
+              203.1,
+              1125.3,
+              715.0
+            ]
+          },
+          {
+            "class": "tie",
+            "confidence": 0.452,
+            "box_xyxy": [
+              361.4,
+              437.7,
+              524.7,
+              717.3
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

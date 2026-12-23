@@ -1,0 +1,126 @@
+{
+  "img_size": 128,
+  "batch_size": 32,
+  "subset_sizes": {
+    "train": 2500,
+    "val": 500,
+    "test": 1000
+  },
+  "pretrained_comparison": [
+    {
+      "model": "resnet18",
+      "backbone_params": 11176512,
+      "feature_dim": 512,
+      "feature_extract_time_s": 30.9,
+      "linear_head_params": 5130,
+      "test_accuracy": 0.596
+    },
+    {
+      "model": "vgg11",
+      "backbone_params": 9220480,
+      "feature_dim": 512,
+      "feature_extract_time_s": 60.6,
+      "linear_head_params": 5130,
+      "test_accuracy": 0.447
+    },
+    {
+      "model": "densenet121",
+      "backbone_params": 6953856,
+      "feature_dim": 1024,
+      "feature_extract_time_s": 71.7,
+      "linear_head_params": 10250,
+      "test_accuracy": 0.643
+    },
+    {
+      "model": "mobilenet_v2",
+      "backbone_params": 2223872,
+      "feature_dim": 1280,
+      "feature_extract_time_s": 24.2,
+      "linear_head_params": 12810,
+      "test_accuracy": 0.734
+    }
+  ],
+  "fine_tune": {
+    "model": "resnet18",
+    "stage1": {
+      "epochs": 3,
+      "lr": 0.001,
+      "frozen": "all backbone"
+    },
+    "stage2": {
+      "epochs": 2,
+      "lr": 0.0001,
+      "unfrozen": "layer4 + fc"
+    },
+    "trainable_parameters": 8398858,
+    "total_parameters": 11181642,
+    "history": {
+      "train_loss": [
+        1.5963824459075928,
+        0.9613202087402344,
+        0.8023943407058716,
+        0.5999823091506958,
+        0.25628859033584594
+      ],
+      "train_acc": [
+        0.4632,
+        0.7008,
+        0.744,
+        0.7892,
+        0.914
+      ],
+      "val_loss": [
+        1.065522626876831,
+        0.8363271112442017,
+        0.7729175491333008,
+        0.5142506303787231,
+        0.45452361726760865
+      ],
+      "val_acc": [
+        0.68,
+        0.726,
+        0.734,
+        0.826,
+        0.838
+      ],
+      "stage": [
+        "stage1",
+        "stage1",
+        "stage1",
+        "stage2",
+        "stage2"
+      ]
+    },
+    "test_accuracy": 0.828,
+    "test_loss": 0.51,
+    "per_class_f1": {
+      "airplane": 0.8312,
+      "automobile": 0.9091,
+      "bird": 0.7843,
+      "cat": 0.7212,
+      "deer": 0.81,
+      "dog": 0.7614,
+      "frog": 0.8571,
+      "horse": 0.8152,
+      "ship": 0.8788,
+      "truck": 0.9231
+    }
+  },
+  "learning_rate_comparison": [
+    {
+      "learning_rate": 0.0001,
+      "head_test_accuracy": 0.121,
+      "final_head_loss": 2.4863
+    },
+    {
+      "learning_rate": 0.001,
+      "head_test_accuracy": 0.48,
+      "final_head_loss": 1.5883
+    },
+    {
+      "learning_rate": 0.01,
+      "head_test_accuracy": 0.603,
+      "final_head_loss": 1.008
+    }
+  ]
+}

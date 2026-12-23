@@ -1,0 +1,34 @@
+[
+  {
+    "config": "1x128, Adam lr=1e-3",
+    "params": 101770,
+    "epochs": 5,
+    "train_time_s": 16.7,
+    "best_val_acc": 0.8547,
+    "final_val_loss": 0.4245
+  },
+  {
+    "config": "2x256-128, Adam lr=1e-3",
+    "params": 235146,
+    "epochs": 5,
+    "train_time_s": 17.7,
+    "best_val_acc": 0.8523,
+    "final_val_loss": 0.4743
+  },
+  {
+    "config": "2x256-128, SGD lr=1e-2, m=0.9",
+    "params": 235146,
+    "epochs": 5,
+    "train_time_s": 17.9,
+    "best_val_acc": 0.8497,
+    "final_val_loss": 0.4524
+  },
+  {
+    "config": "3x512-256-128, Adam, drop 0.3",
+    "params": 567434,
+    "epochs": 5,
+    "train_time_s": 21.9,
+    "best_val_acc": 0.8487,
+    "final_val_loss": 0.4239
+  }
+]

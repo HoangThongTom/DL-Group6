@@ -1,0 +1,26 @@
+# Practice 1, 2, 5, 6
+torch>=2.0
+torchvision>=0.15
+numpy
+pandas
+matplotlib
+scikit-learn
+pillow
+
+# Practice 2
+tensorboard
+
+# Practice 3
+transformers>=4.40
+datasets
+evaluate
+accelerate>=1.1.0
+
+# Practice 5
+ultralytics
+
+# Notebooks
+jupyter
+nbformat
+nbclient
+ipykernel

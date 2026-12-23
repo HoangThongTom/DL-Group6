@@ -1,0 +1,34 @@
+[
+  {
+    "model": "resnet18",
+    "backbone_params": 11176512,
+    "feature_dim": 512,
+    "feature_extract_time_s": 30.9,
+    "linear_head_params": 5130,
+    "test_accuracy": 0.596
+  },
+  {
+    "model": "vgg11",
+    "backbone_params": 9220480,
+    "feature_dim": 512,
+    "feature_extract_time_s": 60.6,
+    "linear_head_params": 5130,
+    "test_accuracy": 0.447
+  },
+  {
+    "model": "densenet121",
+    "backbone_params": 6953856,
+    "feature_dim": 1024,
+    "feature_extract_time_s": 71.7,
+    "linear_head_params": 10250,
+    "test_accuracy": 0.643
+  },
+  {
+    "model": "mobilenet_v2",
+    "backbone_params": 2223872,
+    "feature_dim": 1280,
+    "feature_extract_time_s": 24.2,
+    "linear_head_params": 12810,
+    "test_accuracy": 0.734
+  }
+]

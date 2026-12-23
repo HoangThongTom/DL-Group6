@@ -1,0 +1,61 @@
+===== RNN (temperature 0.8) =====
+ROMEO: you preares
+To not upseen, rain, fir not eaf all keat he is to dore speow thy nattirs a cous, seecked so and this as deall
+theit usena out the I peNases iush he to be the pelice now in this mas this prive his foor,, the smeradion with as sho lave wood
+Of it, for mret ow yo have fare not have the wit
+
+===== LSTM (temperature 0.8) =====
+ROMEO: heat of th mands ald.
+
+MENENIUS:
+Ore wors
+soull 'fiell: wiblules thor,
+I seel canius the reen hen of lity'd and with
+Which enetwer pleds hir of the the live pood, with thee hird, theat hat your with his hat
+Sewe starching thomices as off whing and Mrant saed the erows if hemvaik I no,
+This worphin a
+
+===== GRU (temperature 0.8) =====
+ROMEO: I smomeblell as ward the were mome of the mavely so shall fullore be the weep; and son yill fair the nack.
+
+First Some, in me:
+The all thin have wish,
+In with his bees to mans, know the by you reprowh entert there to mame reap thome they have speak ene to than me mare, hims or now of demy, chall wit
+
+===== GRU (temperature 0.5) =====
+ROMEO: you not the play, and his me sendered be the word we the shall be the sery him, it thy gray our the prome the are the plees him am that and in the crace, but to the beare the folle to be our your and here and man my the came you the stor bear the good more he pace and the shall so so sent side
+And t
+
+===== GRU (temperature 0.8) =====
+ROMEO: you ngakenolits:
+Where to me senderthe bejpeever and of the people.
+
+MENENIUS:
+I him you.
+
+Sedientr't with sund he senered andreams, and may of the refore a fioper:
+Seare to the sure and our larkentolitt, and I comations his be to the stare am 't sworted foly othen and so Civins,
+Who leat see you ha
+
+===== GRU (temperature 1.0) =====
+ROMEO: you ngakenolits:
+By hereats.
+
+First Sere, pattend wey lath the meg's meg you wour stould an outed rut wave sund he.
+
+Priges hirs mate bear.
+'Tere nor for but I prain I are thee: thee I'll he larkentolitt, and I comatioks his you the stor bear: 'f good, the hesethen and so Civins,
+But of thid Ro pien
+
+===== GRU (temperature 1.2) =====
+ROMEO: you ngtien: mades for his menfes eet;
+ALdjpattend wey lets, all,-gould gryshig, it to lithy outed ruttwavet--'d he.
+
+Priges hirs mate bope.
+'Tere nor for but I praiibe are thee: thee I'Do grilarn: 'gow!
+
+Match well;
+What hay yom the st consarm 'll worted:
+Ley pthen knais loivifs,
+Bux of thid Ro pien
+

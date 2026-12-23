@@ -1,0 +1,14 @@
+# Local materials and caches
+Tài liệu DL/
+.freebuff/
+data/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Large model files / checkpoints (not needed for review)
+*.pt
+practice3_huggingface/results/checkpoints/
+practice3_huggingface/results/finetuned_distilbert_imdb/
+practice2_pretrained_models/results/resnet18_finetuned.pt

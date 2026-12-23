@@ -1,0 +1,86 @@
+{
+  "exercise1": {
+    "model": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+    "sample_sentence": "This deep learning course is surprisingly clear and useful!",
+    "prediction": {
+      "label": "POSITIVE",
+      "score": 0.9998403787612915
+    }
+  },
+  "exercise2": {
+    "checkpoint": "distilbert/distilbert-base-uncased",
+    "max_length": 256,
+    "dataset": "stanfordnlp/imdb",
+    "sizes": {
+      "train": 1500,
+      "val": 500,
+      "test": 1000
+    },
+    "training_args": {
+      "output_dir": "results/checkpoints",
+      "learning_rate": 2e-05,
+      "per_device_train_batch_size": 16,
+      "per_device_eval_batch_size": 32,
+      "num_train_epochs": 1,
+      "weight_decay": 0.01,
+      "logging_steps": 20,
+      "save_strategy": "no",
+      "report_to": "none",
+      "seed": 42,
+      "fp16": false,
+      "eval_strategy": "epoch"
+    },
+    "fine_tune_time_s": 857.8,
+    "train_loss": 0.545,
+    "validation_metrics": {
+      "eval_loss": 0.3839,
+      "eval_accuracy": 0.86,
+      "eval_f1": 0.8606
+    },
+    "test_metrics": {
+      "eval_loss": 0.3866,
+      "eval_accuracy": 0.844,
+      "eval_f1": 0.848
+    },
+    "loss_history": [
+      {
+        "step": 20,
+        "loss": 0.6919
+      },
+      {
+        "step": 40,
+        "loss": 0.6371
+      },
+      {
+        "step": 60,
+        "loss": 0.5256
+      },
+      {
+        "step": 80,
+        "loss": 0.4505
+      }
+    ],
+    "inference_samples": [
+      {
+        "sentence": "This movie was a masterpiece, I enjoyed every minute of it.",
+        "label": "POSITIVE",
+        "score": 0.8431
+      },
+      {
+        "sentence": "Terrible film, I want my two hours back.",
+        "label": "NEGATIVE",
+        "score": 0.6771
+      },
+      {
+        "sentence": "The plot was confusing and the acting was flat, I would not recommend it.",
+        "label": "NEGATIVE",
+        "score": 0.728
+      },
+      {
+        "sentence": "A wonderful story with great acting and a beautiful soundtrack.",
+        "label": "POSITIVE",
+        "score": 0.855
+      }
+    ]
+  }
+}
